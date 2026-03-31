@@ -1,0 +1,306 @@
+﻿@{
+
+    List<TbMenuCategory> MenuCategories = ViewBag.MenuCategories;
+    List<TbMenuReview> phapcomment = ViewBag.phapcomment;
+}
+
+  <div>
+        <a style="width: 160px;  position: absolute;
+    top: 5px;
+    right: 40px;
+    z-index: -10;" href="#">
+            <img alt="tet" src="~/assets/TrangTri/ngay-xuan-vinh-hoa-phu-quy-ve.webp" style="width:200px;" /> 
+        </a>
+    </div>
+<div style="  position: absolute;
+    top: 107px;
+    left: 40px;
+    z-index: -10;">
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />   
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+    <img style="width: 160px" src="~/assets/TrangTri/tetphap.png" alt="Alternate Text" />
+</div>
+<div>
+    <a class="AnhhPhapp-p-left" href="#">
+        <img alt="tet" src="~/assets/trangtri/13.png" style="width:200px;" />
+    </a>
+</div>
+
+<div>
+    <a class="AnhhPhapp-n-right" href="#">
+        <img alt="tet" src="~/assets/trangtri/10.png" style="width:290px;" />
+    </a>
+</div>
+<!-- Hero Start -->
+<div class="container-fluid py-6 my-6 mt-0">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-7 col-md-12">
+                <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-4 animated bounceInDown">Chào Mừng Đến Với Pantus</small>
+                <h1 class="display-1 mb-4 animated bounceInDown" style="color: #b11322 !important;">
+                    Dịch Vụ <span class="text-dark">Pan</span>tus<br>
+                    Sự Kiện Trong Mơ
+                </h1>
+
+                <a href="~/Booking/Booking" class="btn btn-danger border-0 rounded-pill py-3 px-4 px-md-5 me-4 animated bounceInLeft">Đặt Bàn</a>
+                <a href="~/Home/Blog" class="btn btn-danger border-0 rounded-pill py-3 px-4 px-md-5 animated bounceInLeft">Tin Tức</a>
+            </div>
+            <div class="col-lg-5 col-md-12">
+                @* <img src="~/assets/img/hero.png" class="img-fluid rounded rung" alt=""> *@
+                <img src="~/assets/trangtri/phapran.png" class="img-fluid rounded " style="width: 650px; height: auto;" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div>
+    <a class="AnhhPhapp-our-left" href="#">
+        <img alt="tet" src="~/assets/TrangTri/nam-moi-hanh-phuc-binh-an-den.webp" style="width:150px;" />
+    </a>
+</div>
+<div>
+    <a class="AnhhPhapp-sv-left" href="#" style="position: absolute; top: 900px; left: 200px;">
+        <img alt="tet" src="~/assets/TrangTri/13.png" style="width:250px;" />
+    </a>
+</div>
+<div>
+    <a href="#" style="position: absolute; top: 920px; right: 180px;">
+        <img alt="tet" src="~/assets/TrangTri/5.png" style="width:250px;" />
+    </a>
+</div>
+<!--* Decorate End  *-->
+<!-- Service Start -->
+<div class="container-fluid service py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Dịch Vụ Của Chúng Tôi </small>
+            <h1 class="display-5 mb-5">Chúng tôi sẽ Phục Vụ</h1>
+        </div>
+        <div class="row g-4">
+            @await Component.InvokeAsync("Services")
+        </div>
+    </div>
+</div>
+<!-- Service End -->
+<!-- Events Start -->
+<div class="container-fluid event py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Sự Kiện</small>
+            <h1 class="display-5 mb-5">Thư viện sự kiện xã hội và chuyên nghiệp của chúng tôi</h1>
+        </div>
+        <div class="tab-class text-center">
+            <ul class="nav nav-pills d-inline-flex justify-content-center mb-5 wow bounceInUp" data-wow-delay="0.1s">
+                <li class="nav-item p-2">
+                    <a class="d-flex mx-2 py-2 border border-primary bg-light rounded-pill active" data-bs-toggle="pill" href="#tab-1">
+                        <span class="text-dark" style="width: 150px;">Tất Cả Sự Kiện</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div id="tab-1" class="tab-pane fade show p-0 active">
+                    <div class="row g-4">
+                        <div class="col-lg-12">
+                            <div class="row g-4">
+                                @await Component.InvokeAsync("Event")
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Events End -->
+<!-- Menu Start -->
+<div class="container-fluid menu bg-light py-6 my-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Món Ăn Của Chúng Tôi</small>
+            <h1 class="display-5 mb-5">Các Món Ăn Ngon Của Nhà Hàng</h1>
+        </div>
+        <div class="tab-class text-center">
+            <ul class="nav nav-pills d-inline-flex justify-content-center mb-5 wow bounceInUp" data-wow-delay="0.1s">
+                <li class="nav-item p-2">
+                    <a class="d-flex py-2 mx-2 border border-primary bg-white rounded-pill active" data-bs-toggle="pill" href="#tab-6">
+                        <span class="text-dark" style="width: 150px;">Starter</span>
+                    </a>
+                </li>
+                @foreach (var p in MenuCategories.Where(i => (bool)i.IsActive))
+                {
+
+                    <li class="nav-item p-2">
+                        <a class="d-flex py-2 mx-2 border border-primary bg-white rounded-pill" data-bs-toggle="pill" href="#@p.Alias">
+                            <span class="text-dark" style="width: 150px;">@p.Title</span>
+                        </a>
+                    </li>
+                }
+            </ul>
+            <div class="tab-content">
+                <div id="tab-6" class="tab-pane fade show p-0 active">
+                    <div class="row g-4">
+                        @await Component.InvokeAsync("MenuFood")
+                    </div>
+                </div>
+
+                <div id="mon-an-chinh" class="tab-pane fade show p-0">
+                    @await Component.InvokeAsync("MenuFood", new { categoryId = 1 })
+                </div>
+                <div id="mon-nhau" class="tab-pane fade show p-0">
+                    @await Component.InvokeAsync("MenuFood", new { categoryId = 2 })
+                </div>
+                <div id="trang-mieng" class="tab-pane fade show p-0">
+                    @await Component.InvokeAsync("MenuFood", new { categoryId = 5 })
+                </div>
+                <div id="do-uong" class="tab-pane fade show p-0">
+                    @await Component.InvokeAsync("MenuFood", new { categoryId = 7 })
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Menu End -->
+<!-- Team Start -->
+<div class="container-fluid team py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Chủ Nhà Hàng</small>
+            <h1 class="display-5 mb-5">Người Quyền Lực</h1>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-3 col-md-6 wow bounceInUp" data-wow-delay="0.1s">
+                <div class="team-item rounded">
+                    <img class="img-fluid rounded-top" src="~/assets/img/team-1.jpg" alt="">
+                    <div class="team-content text-center py-3 bg-dark rounded-bottom">
+                        <h4 class="text-primary">Khánh Huyền</h4>
+                        <p class="text-white mb-0">Cô Chủ 1</p>
+                    </div>
+                    <div class="team-icon d-flex flex-column justify-content-center m-4">
+                        <a class="share btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fas fa-share-alt"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 wow bounceInUp" data-wow-delay="0.3s">
+                <div class="team-item rounded">
+                    <img class="img-fluid rounded-top" src="~/assets/Boss/tu.jpg" alt="">
+                    <div class="team-content text-center py-3 bg-dark rounded-bottom">
+                        <h4 class="text-primary">Khánh Trâm</h4>
+                        <p class="text-white mb-0">Cô Chủ 2</p>
+                    </div>
+                    <div class="team-icon d-flex flex-column justify-content-center m-4">
+                        <a class="share btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fas fa-share-alt"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 wow bounceInUp" data-wow-delay="0.5s">
+                <div class="team-item rounded">
+                    <img class="img-fluid rounded-top" src="~/assets/img/team-3.jpg" alt="">
+                    <div class="team-content text-center py-3 bg-dark rounded-bottom">
+                        <h4 class="text-primary">Đình Phát</h4>
+                        <p class="text-white mb-0">Ông Chủ 3</p>
+                    </div>
+                    <div class="team-icon d-flex flex-column justify-content-center m-4">
+                        <a class="share btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fas fa-share-alt"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="share-link btn btn-primary btn-md-square rounded-circle mb-2" href=""><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Team End -->
+<!-- Testimonial Start -->
+<div class="container-fluid py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Khách Hàng</small>
+            <h1 class="display-5 mb-5">Những Bình Luận Của Khách Hàng!</h1>
+        </div>
+        <div class="owl-carousel owl-theme testimonial-carousel testimonial-carousel-1 mb-4 wow bounceInUp" data-wow-delay="0.1s">
+            @foreach (var p in phapcomment)
+            {
+                <div class="testimonial-item rounded bg-light">
+                    <div class="d-flex mb-3">
+                        <img src="@p.Image" class="img-fluid rounded-circle flex-shrink-0" alt="">
+                        <div class="position-absolute" style="top: 15px; right: 20px;">
+                            <i class="fa fa-quote-right fa-2x"></i>
+                        </div>
+                        <div class="ps-3 my-auto">
+                            <h4 class="mb-0">@p.Name</h4>
+                            <p class="m-0">@p.Phone</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="d-flex">
+                            @for (int i = 0; i < p.Rating; i++)
+                            {
+                                <i class="fas fa-star text-primary"></i>
+                            }
+                        </div>
+                        <p class="fs-5 m-0 pt-3">@p.Detail</p>
+                    </div>
+
+                </div>
+            }
+        </div>
+        <div class="owl-carousel testimonial-carousel testimonial-carousel-2 wow bounceInUp" data-wow-delay="0.3s">
+            @foreach (var p in phapcomment)
+            {
+                <div class="testimonial-item rounded bg-light">
+                    <div class="d-flex mb-3">
+                        <img src="@p.Image" class="img-fluid rounded-circle flex-shrink-0" alt="">
+                        <div class="position-absolute" style="top: 15px; right: 20px;">
+                            <i class="fa fa-quote-right fa-2x"></i>
+                        </div>
+                        <div class="ps-3 my-auto">
+                            <h4 class="mb-0">@p.Name</h4>
+                            <p class="m-0">@p.Phone</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <div class="d-flex">
+                            @for (int i = 0; i < p.Rating; i++)
+                            {
+                                <i class="fas fa-star text-primary"></i>
+                            }
+                        </div>
+                        <p class="fs-5 m-0 pt-3">@p.Detail</p>
+                    </div>
+
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- Testimonial End -->
+<!-- Blog Start -->
+<div class="container-fluid blog py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Bài Viết</small>
+            <h1 class="display-5 mb-5">Những Bài Viết Mới Nhất</h1>
+        </div>
+        <div class="row gx-4 justify-content-center">
+            @await Component.InvokeAsync("Blog")
+
+        </div>
+    </div>
+</div>
+<!-- Blog End -->

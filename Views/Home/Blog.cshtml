@@ -1,0 +1,36 @@
+﻿<div>
+    <a class="AnhhPhapp-blog-left" href="#">
+        <img alt="tet" src="~/assets/trangtri/ruoc-den-trung-thu.webp" style="width:200px;" />
+    </a>
+</div>
+
+<div>
+    <a class="AnhhPhapp-blog-right" href="#">
+        <img alt="tet" src="~/assets/trangtri/ruoc-den-trung-thu2.png" style="width:290px;" />
+    </a>
+</div>
+  <!-- Hero Start -->
+<div class="container-fluid bg-light py-6 my-6 mt-0">
+    <div class="container text-center animated bounceInDown">
+        <h1 class="display-1 mb-4 text-danger">Tin Tức </h1>
+        <ol class="breadcrumb justify-content-center mb-0 animated bounceInDown">
+            <li class="breadcrumb-item"><a class="text-danger" href="#">Trang Chủ</a></li>
+            <li class="breadcrumb-item"><a class="text-danger" href="#">Pages</a></li>
+            <li class="breadcrumb-item text-danger" aria-current="page">Tin Tức</li>
+        </ol>
+    </div>
+</div>
+<!-- Hero End -->
+<!-- Blog Start -->
+<div class="container-fluid blog py-6">
+    <div class="container">
+        <div class="text-center wow bounceInUp" data-wow-delay="0.1s">
+            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Our Blog</small>
+            <h1 class="display-5 mb-5">Những Tin Tức Mới Nhất</h1>
+        </div>
+        <div class="row gx-4 justify-content-center">
+            @await Component.InvokeAsync("Blog")
+        </div>
+    </div>
+</div>
+<!-- Blog End -->
